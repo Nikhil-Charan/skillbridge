@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 75% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 75% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 75% 15%;
+
+    --primary: 215 75% 15%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 96%;
+    --secondary-foreground: 215 75% 15%;
+
+    --muted: 220 20% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 251 100% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 251 100% 65%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 215 75% 15%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 251 100% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 75% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 215 75% 22%;
+    --sidebar-ring: 251 100% 65%;
+
+    /* Custom tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(215 75% 15%), hsl(251 100% 65%));
+    --gradient-accent: linear-gradient(135deg, hsl(251 100% 65%), hsl(280 100% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(220 20% 98%), hsl(220 20% 96%));
+    --shadow-card: 0 1px 3px 0 hsl(215 75% 15% / 0.06), 0 1px 2px -1px hsl(215 75% 15% / 0.06);
+    --shadow-card-hover: 0 10px 25px -5px hsl(215 75% 15% / 0.1), 0 8px 10px -6px hsl(215 75% 15% / 0.05);
+    --shadow-elevated: 0 20px 40px -10px hsl(215 75% 15% / 0.15);
+
+    /* Streak colors */
+    --streak: 25 95% 53%;
+    --streak-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 215 75% 8%;
+    --foreground: 220 20% 96%;
+    --card: 215 60% 12%;
+    --card-foreground: 220 20% 96%;
+    --popover: 215 60% 12%;
+    --popover-foreground: 220 20% 96%;
+    --primary: 251 100% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 50% 18%;
+    --secondary-foreground: 220 20% 96%;
+    --muted: 215 50% 18%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 251 100% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 50% 18%;
+    --input: 215 50% 18%;
+    --ring: 251 100% 65%;
+    --sidebar-background: 215 75% 8%;
+    --sidebar-foreground: 220 20% 96%;
+    --sidebar-primary: 251 100% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 50% 18%;
+    --sidebar-accent-foreground: 220 20% 96%;
+    --sidebar-border: 215 50% 18%;
+    --sidebar-ring: 251 100% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+  .bg-gradient-accent {
+    background-image: var(--gradient-accent);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .glass {
+    @apply bg-background/80 backdrop-blur-lg;
+  }
+}

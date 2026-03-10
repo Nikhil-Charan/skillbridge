@@ -1,0 +1,192 @@
+import { CareerPath, StudyModule, DailyTask, Internship, UserProfile } from "@/types";
+
+export const careerPaths: CareerPath[] = [
+  {
+    id: "1",
+    career_name: "Software Development",
+    icon: "💻",
+    description: "Master full-stack development from basics to deployment",
+    required_skills: ["JavaScript", "React", "Node.js", "SQL", "Git", "DSA"],
+    roadmap: [
+      { month: 1, title: "Programming Fundamentals", topics: ["Variables & Data Types", "Control Flow", "Functions", "OOP Basics"], description: "Build a strong foundation in programming with Python/Java/C++" },
+      { month: 2, title: "Advanced Programming", topics: ["OOP Deep Dive", "Error Handling", "File I/O", "Libraries"], description: "Master object-oriented programming and standard libraries" },
+      { month: 3, title: "Data Structures I", topics: ["Arrays", "Strings", "Linked Lists", "Stacks & Queues"], description: "Learn fundamental data structures and their implementations" },
+      { month: 4, title: "Data Structures II", topics: ["Hash Maps", "Trees", "Heaps", "Priority Queues"], description: "Master intermediate data structures" },
+      { month: 5, title: "Advanced DSA I", topics: ["Graphs", "BFS/DFS", "Dynamic Programming", "Greedy Algorithms"], description: "Tackle advanced algorithms and problem-solving" },
+      { month: 6, title: "Advanced DSA II", topics: ["Backtracking", "Sliding Window", "Two Pointers", "50 LeetCode Medium"], description: "Solve 100+ LeetCode problems" },
+      { month: 7, title: "Frontend Development", topics: ["HTML/CSS", "JavaScript DOM", "React Basics", "State Management"], description: "Build interactive web interfaces" },
+      { month: 8, title: "Backend Development", topics: ["Node.js", "Express", "REST APIs", "Database Design"], description: "Create robust server-side applications" },
+      { month: 9, title: "Project Building I", topics: ["Full-Stack Project", "Git & GitHub", "CI/CD Basics", "Testing"], description: "Build and deploy your first real project" },
+      { month: 10, title: "Project Building II", topics: ["Second Project", "Cloud Deployment", "Documentation", "Portfolio"], description: "Complete portfolio with deployed projects" },
+      { month: 11, title: "Interview Preparation", topics: ["Mock Interviews", "System Design Basics", "Resume Optimization", "LinkedIn"], description: "Get interview-ready with mock sessions" },
+      { month: 12, title: "Internship Applications", topics: ["Apply to Companies", "Cold Emailing", "Daily Coding", "Networking"], description: "Active internship hunting and daily practice" },
+    ],
+  },
+  {
+    id: "2",
+    career_name: "Data Science",
+    icon: "📊",
+    description: "From statistics to machine learning pipelines",
+    required_skills: ["Python", "Statistics", "SQL", "Pandas", "Scikit-learn", "Visualization"],
+    roadmap: [
+      { month: 1, title: "Python for Data Science", topics: ["Python Basics", "NumPy", "Jupyter Notebooks", "Data Types"], description: "Master Python fundamentals for data work" },
+      { month: 2, title: "Statistics & Probability", topics: ["Descriptive Stats", "Probability", "Distributions", "Hypothesis Testing"], description: "Build strong statistical foundations" },
+      { month: 3, title: "Data Wrangling", topics: ["Pandas", "Data Cleaning", "Missing Values", "Feature Engineering"], description: "Learn to clean and prepare data" },
+      { month: 4, title: "Data Visualization", topics: ["Matplotlib", "Seaborn", "Plotly", "Dashboard Design"], description: "Create compelling data visualizations" },
+      { month: 5, title: "SQL & Databases", topics: ["SQL Queries", "Joins", "Aggregations", "Database Design"], description: "Master data retrieval with SQL" },
+      { month: 6, title: "Machine Learning I", topics: ["Linear Regression", "Classification", "Decision Trees", "Model Evaluation"], description: "Introduction to ML algorithms" },
+      { month: 7, title: "Machine Learning II", topics: ["Ensemble Methods", "SVM", "Clustering", "Dimensionality Reduction"], description: "Advanced ML techniques" },
+      { month: 8, title: "Deep Learning Basics", topics: ["Neural Networks", "TensorFlow/Keras", "CNNs", "Transfer Learning"], description: "Get started with deep learning" },
+      { month: 9, title: "Real Projects", topics: ["End-to-End ML Project", "Kaggle Competitions", "Model Deployment", "APIs"], description: "Build complete data science projects" },
+      { month: 10, title: "Advanced Topics", topics: ["NLP Basics", "Time Series", "Recommendation Systems", "A/B Testing"], description: "Explore specialized data science domains" },
+      { month: 11, title: "Portfolio & Interview", topics: ["GitHub Portfolio", "Technical Writing", "Mock Interviews", "Case Studies"], description: "Prepare for data science interviews" },
+      { month: 12, title: "Job Applications", topics: ["Apply to Roles", "Networking", "Interview Practice", "Continuous Learning"], description: "Land your data science internship" },
+    ],
+  },
+  {
+    id: "3",
+    career_name: "Cybersecurity",
+    icon: "🔐",
+    description: "Learn to protect systems and fight cyber threats",
+    required_skills: ["Networking", "Linux", "Python", "Cryptography", "Penetration Testing"],
+    roadmap: [
+      { month: 1, title: "Networking Fundamentals", topics: ["OSI Model", "TCP/IP", "DNS", "HTTP/HTTPS"], description: "Understand how networks work" },
+      { month: 2, title: "Linux Mastery", topics: ["CLI", "File System", "Permissions", "Shell Scripting"], description: "Master Linux for security work" },
+      { month: 3, title: "Security Foundations", topics: ["CIA Triad", "Threats", "Vulnerabilities", "Risk Management"], description: "Learn core security concepts" },
+      { month: 4, title: "Cryptography", topics: ["Encryption", "Hashing", "PKI", "Digital Signatures"], description: "Understand cryptographic principles" },
+      { month: 5, title: "Web Security", topics: ["OWASP Top 10", "XSS", "SQL Injection", "CSRF"], description: "Learn web application security" },
+      { month: 6, title: "Penetration Testing I", topics: ["Reconnaissance", "Scanning", "Exploitation", "Metasploit"], description: "Introduction to ethical hacking" },
+      { month: 7, title: "Penetration Testing II", topics: ["Privilege Escalation", "Pivoting", "Reporting", "CTF Challenges"], description: "Advanced penetration testing" },
+      { month: 8, title: "Security Tools", topics: ["Wireshark", "Nmap", "Burp Suite", "SIEM"], description: "Master industry security tools" },
+      { month: 9, title: "Incident Response", topics: ["Forensics", "Malware Analysis", "Log Analysis", "Threat Hunting"], description: "Learn to respond to security incidents" },
+      { month: 10, title: "Cloud Security", topics: ["AWS Security", "Container Security", "IAM", "Compliance"], description: "Secure cloud environments" },
+      { month: 11, title: "Certifications & Portfolio", topics: ["CompTIA Security+", "CEH Prep", "Bug Bounties", "Write-ups"], description: "Get certified and build portfolio" },
+      { month: 12, title: "Career Launch", topics: ["Apply to SOC Roles", "Interview Prep", "Networking", "CTF Competitions"], description: "Land your cybersecurity internship" },
+    ],
+  },
+  {
+    id: "4",
+    career_name: "AI/ML",
+    icon: "🤖",
+    description: "Build intelligent systems with AI and machine learning",
+    required_skills: ["Python", "Math", "TensorFlow", "PyTorch", "NLP", "Computer Vision"],
+    roadmap: [
+      { month: 1, title: "Mathematics for AI", topics: ["Linear Algebra", "Calculus", "Probability", "Statistics"], description: "Build the math foundation for AI" },
+      { month: 2, title: "Python & Libraries", topics: ["NumPy", "Pandas", "Matplotlib", "Jupyter"], description: "Master Python for AI development" },
+      { month: 3, title: "ML Fundamentals", topics: ["Supervised Learning", "Unsupervised Learning", "Model Evaluation", "Bias-Variance"], description: "Core machine learning concepts" },
+      { month: 4, title: "Deep Learning I", topics: ["Neural Networks", "Backpropagation", "Activation Functions", "Optimizers"], description: "Understanding deep learning" },
+      { month: 5, title: "Deep Learning II", topics: ["CNNs", "RNNs", "LSTMs", "Attention Mechanisms"], description: "Advanced neural architectures" },
+      { month: 6, title: "NLP", topics: ["Text Processing", "Word Embeddings", "Transformers", "BERT/GPT"], description: "Natural Language Processing" },
+      { month: 7, title: "Computer Vision", topics: ["Image Classification", "Object Detection", "GANs", "Image Segmentation"], description: "Build vision AI systems" },
+      { month: 8, title: "MLOps", topics: ["Model Deployment", "Docker", "ML Pipelines", "Monitoring"], description: "Production ML systems" },
+      { month: 9, title: "Research Project", topics: ["Paper Reading", "Experiment Design", "Implementation", "Results"], description: "Conduct an AI research project" },
+      { month: 10, title: "Advanced Topics", topics: ["Reinforcement Learning", "Federated Learning", "AI Ethics", "AutoML"], description: "Explore cutting-edge AI" },
+      { month: 11, title: "Portfolio & Papers", topics: ["GitHub Portfolio", "Blog Posts", "Conference Prep", "Mock Interviews"], description: "Showcase your AI work" },
+      { month: 12, title: "Career Launch", topics: ["Apply to AI Labs", "Research Internships", "Kaggle Competitions", "Networking"], description: "Land your AI/ML internship" },
+    ],
+  },
+  {
+    id: "5",
+    career_name: "UI/UX Design",
+    icon: "🎨",
+    description: "Design beautiful, user-centered digital experiences",
+    required_skills: ["Figma", "User Research", "Prototyping", "Visual Design", "Interaction Design"],
+    roadmap: [
+      { month: 1, title: "Design Thinking", topics: ["Empathy", "Define", "Ideate", "Prototype & Test"], description: "Learn the design thinking process" },
+      { month: 2, title: "UI Fundamentals", topics: ["Typography", "Color Theory", "Layout", "Grid Systems"], description: "Master visual design principles" },
+      { month: 3, title: "Figma Mastery", topics: ["Components", "Auto Layout", "Variants", "Prototyping"], description: "Become proficient in Figma" },
+      { month: 4, title: "User Research", topics: ["Interviews", "Surveys", "Personas", "User Journeys"], description: "Learn to understand users" },
+      { month: 5, title: "Information Architecture", topics: ["Card Sorting", "Sitemaps", "Navigation", "Content Strategy"], description: "Organize information effectively" },
+      { month: 6, title: "Interaction Design", topics: ["Micro-interactions", "Animation", "Gestures", "Accessibility"], description: "Design engaging interactions" },
+      { month: 7, title: "Design Systems", topics: ["Token Systems", "Component Libraries", "Documentation", "Brand Guidelines"], description: "Build scalable design systems" },
+      { month: 8, title: "Usability Testing", topics: ["Test Plans", "Moderated Tests", "Analytics", "Heuristic Evaluation"], description: "Validate designs with users" },
+      { month: 9, title: "Portfolio Project I", topics: ["Case Study", "Process Documentation", "Mobile App Design", "Presentation"], description: "Build your first case study" },
+      { month: 10, title: "Portfolio Project II", topics: ["Web App Design", "Redesign Challenge", "Design Sprint", "Stakeholder Presentation"], description: "Complete your portfolio" },
+      { month: 11, title: "Interview Prep", topics: ["Design Challenges", "Portfolio Review", "Whiteboard Sessions", "Salary Negotiation"], description: "Prepare for UX interviews" },
+      { month: 12, title: "Career Launch", topics: ["Apply to Roles", "Freelance Projects", "Community", "Continuous Learning"], description: "Land your UX internship" },
+    ],
+  },
+];
+
+export const mockStudyModules: StudyModule[] = [
+  {
+    id: "1",
+    career_name: "Software Development",
+    month_number: 3,
+    topic_name: "Arrays & Strings",
+    description: "Master array manipulation and string algorithms",
+    youtube_links: [
+      { title: "Arrays Explained - CS Dojo", url: "https://youtube.com/watch?v=example1" },
+      { title: "String Algorithms - NeetCode", url: "https://youtube.com/watch?v=example2" },
+      { title: "Two Pointer Technique", url: "https://youtube.com/watch?v=example3" },
+    ],
+    leetcode_links: [
+      { title: "Two Sum", url: "https://leetcode.com/problems/two-sum", difficulty: "Easy" },
+      { title: "Valid Anagram", url: "https://leetcode.com/problems/valid-anagram", difficulty: "Easy" },
+      { title: "3Sum", url: "https://leetcode.com/problems/3sum", difficulty: "Medium" },
+      { title: "Container With Most Water", url: "https://leetcode.com/problems/container-with-most-water", difficulty: "Medium" },
+    ],
+    practice_resources: [
+      { title: "HackerRank Arrays", url: "https://hackerrank.com/domains/data-structures/arrays" },
+      { title: "GeeksforGeeks Strings", url: "https://geeksforgeeks.org/string-data-structure" },
+    ],
+  },
+  {
+    id: "2",
+    career_name: "Software Development",
+    month_number: 3,
+    topic_name: "Linked Lists",
+    description: "Understand linked list operations and patterns",
+    youtube_links: [
+      { title: "Linked Lists - mycodeschool", url: "https://youtube.com/watch?v=example4" },
+      { title: "Reverse a Linked List", url: "https://youtube.com/watch?v=example5" },
+    ],
+    leetcode_links: [
+      { title: "Reverse Linked List", url: "https://leetcode.com/problems/reverse-linked-list", difficulty: "Easy" },
+      { title: "Merge Two Sorted Lists", url: "https://leetcode.com/problems/merge-two-sorted-lists", difficulty: "Easy" },
+      { title: "Linked List Cycle", url: "https://leetcode.com/problems/linked-list-cycle", difficulty: "Easy" },
+    ],
+    practice_resources: [
+      { title: "Visualgo Linked Lists", url: "https://visualgo.net/en/list" },
+    ],
+  },
+];
+
+export const mockDailyTasks: DailyTask[] = [
+  { id: "1", topic: "Binary Search", type: "dsa", time_limit_minutes: 30, completed: false, description: "Learn and implement binary search algorithm" },
+  { id: "2", topic: "Two Sum (LeetCode #1)", type: "leetcode", time_limit_minutes: 25, completed: false, description: "Solve using hash map approach" },
+  { id: "3", topic: "Valid Parentheses (LeetCode #20)", type: "leetcode", time_limit_minutes: 25, completed: true, description: "Solve using stack data structure" },
+  { id: "4", topic: "REST API Basics", type: "concept", time_limit_minutes: 30, completed: false, description: "Learn HTTP methods, status codes, and API design" },
+  { id: "5", topic: "Build a Todo API", type: "practice", time_limit_minutes: 30, completed: false, description: "Practice building a simple REST API" },
+];
+
+export const mockInternships: Internship[] = [
+  { id: "1", company_name: "Google", role: "SWE Intern", required_skills: ["Python", "DSA", "System Design"], verified: true, application_link: "https://careers.google.com", match_percent: 85 },
+  { id: "2", company_name: "Microsoft", role: "Software Engineering Intern", required_skills: ["C++", "DSA", "OOP"], verified: true, application_link: "https://careers.microsoft.com", match_percent: 78 },
+  { id: "3", company_name: "Amazon", role: "SDE Intern", required_skills: ["Java", "DSA", "Leadership Principles"], verified: true, application_link: "https://amazon.jobs", match_percent: 72 },
+  { id: "4", company_name: "Meta", role: "Software Engineer Intern", required_skills: ["React", "JavaScript", "DSA"], verified: true, application_link: "https://metacareers.com", match_percent: 90 },
+  { id: "5", company_name: "Stripe", role: "Backend Intern", required_skills: ["Ruby", "APIs", "Databases"], verified: true, application_link: "https://stripe.com/jobs", match_percent: 65 },
+  { id: "6", company_name: "StartupXYZ", role: "Full Stack Intern", required_skills: ["React", "Node.js", "MongoDB"], verified: false, application_link: "#", match_percent: 88 },
+];
+
+export const mockUser: UserProfile = {
+  id: "1",
+  name: "Alex Johnson",
+  email: "alex@university.edu",
+  role: "student",
+  selected_career: "Software Development",
+  year_plan_progress: 28,
+  daily_streak: 7,
+  total_points: 1250,
+  current_month: 3,
+  badges: ["🔥 7-Day Streak", "📚 First Module Complete", "💡 10 Problems Solved"],
+};
+
+export const botResponses: Record<string, string> = {
+  default: "I can help you with coding doubts, roadmap questions, and interview prep. Try asking about a specific data structure, algorithm, or career topic!",
+  dsa: "**Data Structures & Algorithms** are the foundation of technical interviews. Start with Arrays and Strings, then move to Linked Lists, Trees, and Graphs. I recommend solving at least 2-3 problems daily on LeetCode.\n\n**Suggested practice:**\n- Two Sum (Easy)\n- Valid Parentheses (Easy)\n- Merge Intervals (Medium)",
+  interview: "**Interview Preparation Tips:**\n\n1. **Technical**: Solve 150+ LeetCode problems (Easy: 50, Medium: 80, Hard: 20)\n2. **Behavioral**: Prepare STAR method stories\n3. **System Design**: Learn basics - Load Balancers, Caching, Databases\n4. **Communication**: Practice explaining your thought process\n\nStart mock interviews by Month 11 of your roadmap!",
+  react: "**React** is a powerful frontend library. Key concepts to master:\n\n- Components & JSX\n- State & Props\n- Hooks (useState, useEffect, useContext)\n- React Router\n- State Management (Context API or Redux)\n\nBuild at least 2 projects using React for your portfolio!",
+  python: "**Python** is great for beginners and data science. Focus on:\n\n- Variables, Data Types, Control Flow\n- Functions & OOP\n- List Comprehensions\n- Libraries: NumPy, Pandas, Matplotlib\n\nPractice on HackerRank and LeetCode!",
+  roadmap: "Your **12-month roadmap** is designed to make you internship-ready:\n\n📅 Months 1-2: Programming Basics\n📅 Months 3-4: Data Structures\n📅 Months 5-6: Advanced DSA\n📅 Months 7-8: Development Stack\n📅 Months 9-10: Projects\n📅 Month 11: Interview Prep\n📅 Month 12: Applications\n\nStay consistent and follow the daily study plan!",
+};
